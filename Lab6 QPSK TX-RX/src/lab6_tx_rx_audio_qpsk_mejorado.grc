@@ -1,4 +1,4 @@
-../data/entrada/audio_demo.wavoptions:
+options:
   parameters:
     author: ''
     catch_exceptions: 'True'
